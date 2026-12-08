@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>myAGIR · A app móvel do AGIR</title>
+  <meta name="description" content="Trabalho Final de Curso de Miguel Lopes (LEI, Universidade Lusófona): a aplicação móvel do AGIR, feita com a IQA.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="top-bar">
+    <div class="container top-bar-inner">
+      <a class="brand" href="#top">my<span>AGIR</span></a>
+      <nav class="top-nav">
+        <a href="#problem">O problema</a>
+        <a href="#solution">A solução</a>
+        <a href="#done">O que está feito</a>
+        <a href="#next">Próximos passos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero: what the project is, who made it -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Trabalho Final de Curso · Engenharia Informática · Universidade Lusófona · 2026/27</p>
+          <h1>my<span>AGIR</span></h1>
+          <p class="lead">A aplicação móvel do AGIR, para quem trabalha longe do computador: as tarefas, os processos e os documentos à mão no telemóvel, também sem rede.</p>
+          <ul class="people">
+            <li><strong>Autor:</strong> Miguel Lopes (a22404033)</li>
+            <li><strong>Orientador:</strong> Prof. Martijn Kuipers</li>
+            <li><strong>Em parceria com:</strong> IQA</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#done">O que já está feito</a>
+            <span class="button button-light is-disabled" title="O vídeo da 1.ª entrega fica aqui em breve">Vídeo (em breve)</span>
+          </div>
+        </div>
+        <div class="hero-phone">
+          <img class="phone" src="images/main.webp" alt="Mockup do ecrã Hoje do myAGIR, com as tarefas atrasadas e as do dia" width="520" height="1125">
+        </div>
+      </div>
+    </section>
+
+    <!-- The problem -->
+    <section id="problem" class="section">
+      <div class="container">
+        <p class="section-tag">O problema</p>
+        <h2>O AGIR no telemóvel é difícil de usar</h2>
+        <div class="two-columns">
+          <p>O AGIR é a plataforma de gestão da qualidade da IQA, usada por mais de cem organizações da indústria, da logística e da saúde. Gere documentos, processos e tarefas, e cada organização configura os seus workflows: não conformidades, auditorias, incidentes e muitos outros.</p>
+          <p>Mas grande parte do trabalho da qualidade acontece longe do computador: na produção, num armazém ou nas instalações de um cliente. O AGIR não tem uma aplicação móvel, e a página web no telemóvel é difícil de usar e precisa de rede o tempo todo. Por isso, as pessoas tomam notas e registam tudo mais tarde.</p>
+        </div>
+
+        <div class="compare">
+          <figure>
+            <img src="images/agir-list.webp" alt="Lista de processos do AGIR aberta no browser de um telemóvel, com a tabela cortada" loading="lazy" width="520" height="857">
+            <figcaption>AGIR no telemóvel: a tabela não cabe no ecrã</figcaption>
+          </figure>
+          <figure>
+            <img src="images/agir-step.webp" alt="Passo de análise na página do AGIR, aberta num telemóvel, com texto cortado" loading="lazy" width="520" height="857">
+            <figcaption>AGIR no telemóvel: texto cortado e campos difíceis de alcançar</figcaption>
+          </figure>
+          <figure class="is-ours">
+            <img src="images/myagir-step.webp" alt="O mesmo passo no myAGIR, com um campo por linha e o botão Submeter sempre visível" loading="lazy" width="520" height="1104">
+            <figcaption>myAGIR: o mesmo passo, feito para o telemóvel</figcaption>
+          </figure>
+        </div>
+        <p class="note">Capturas do ambiente de testes da IQA, com dados fictícios.</p>
+      </div>
+    </section>
+
+    <!-- The solution -->
+    <section id="solution" class="section section-alt">
+      <div class="container">
+        <p class="section-tag">A solução</p>
+        <h2>Uma aplicação própria, ligada ao AGIR pela API</h2>
+        <p class="section-intro">O myAGIR é um complemento ao AGIR: a gestão e a configuração continuam na web, e a aplicação traz para o telemóvel o que faz falta fora do escritório. Liga-se ao AGIR através de um backend próprio, sempre em nome do utilizador e com as mesmas permissões.</p>
+
+        <div class="cards">
+          <article class="card">
+            <h3>Ecrãs feitos para o telemóvel</h3>
+            <p>O dia de trabalho num só ecrã, um passo de cada vez, escolhas de um toque e a câmara dentro do formulário.</p>
+          </article>
+          <article class="card">
+            <h3>As regras de cada cliente</h3>
+            <p>Os formulários do AGIR têm regras próprias de cada cliente. Um motor dentro da aplicação executa-as no telemóvel, com o mesmo comportamento que na web.</p>
+          </article>
+          <article class="card">
+            <h3>Nenhum workflow fica de fora</h3>
+            <p>Quando um formulário usa algo que o motor ainda não suporta, a página do AGIR abre dentro da aplicação, já com a sessão iniciada.</p>
+          </article>
+          <article class="card">
+            <h3>Também sem rede</h3>
+            <p>O que se preenche fica guardado no telemóvel e é enviado quando a rede volta. Se alguém mudou o mesmo processo entretanto, a aplicação avisa.</p>
+          </article>
+        </div>
+
+        <ul class="tech">
+          <li>React Native</li>
+          <li>Expo</li>
+          <li>TypeScript</li>
+          <li>SQLite</li>
+          <li>Node.js</li>
+        </ul>
+
+        <div class="gallery">
+          <figure>
+            <img src="images/main.webp" alt="Ecrã Hoje" loading="lazy" width="520" height="1125">
+            <figcaption>Hoje: o atrasado, o do dia e o planeado</figcaption>
+          </figure>
+          <figure>
+            <img src="images/passo.webp" alt="Ecrã de um passo, com a análise de causas a aparecer pela regra do formulário" loading="lazy" width="520" height="1125">
+            <figcaption>Executar um passo, com as regras do cliente</figcaption>
+          </figure>
+          <figure>
+            <img src="images/ocorrencia.webp" alt="Ecrã de nova ocorrência, preenchida sem rede" loading="lazy" width="520" height="1125">
+            <figcaption>Registar uma ocorrência sem rede</figcaption>
+          </figure>
+          <figure>
+            <img src="images/pendentes.webp" alt="Ecrã de envios, com um conflito por resolver" loading="lazy" width="520" height="1125">
+            <figcaption>Envios pendentes e conflitos</figcaption>
+          </figure>
+        </div>
+
+        <figure class="wide">
+          <img src="images/tablet.webp" alt="Mockup em tablet, com a lista de Hoje e o passo aberto lado a lado" loading="lazy" width="1400" height="994">
+          <figcaption>Em tablet, a lista e o passo aberto ficam lado a lado</figcaption>
+        </figure>
+        <p class="note">Mockups: um primeiro desenho dos ecrãs, que vai mudar com o desenvolvimento.</p>
+      </div>
+    </section>
+
+    <!-- What is done -->
+    <section id="done" class="section">
+      <div class="container">
+        <p class="section-tag">O que está feito · 1.ª entrega, dezembro de 2026</p>
+        <h2>Requisitos, arquitetura, mockups e dois protótipos</h2>
+
+        <div class="done-grid">
+          <ul class="checklist">
+            <li><strong>Requisitos</strong>, casos de uso e user stories, com critérios de aceitação</li>
+            <li><strong>Arquitetura</strong> e modelos de dados da aplicação e do backend</li>
+            <li><strong>Mockups</strong> dos ecrãs principais e um storyboard</li>
+            <li><strong>Protótipo 1</strong>: um formulário montado a partir da sua definição e registos guardados no telemóvel, sem rede</li>
+            <li><strong>Protótipo 2</strong>: as regras reais de um formulário de teste a correr no motor da aplicação, num iPhone, com o mesmo comportamento que na web</li>
+            <li><strong>Inquérito</strong> a dez colaboradores da IQA: nove acham a aplicação útil ou muito útil</li>
+          </ul>
+          <figure class="survey">
+            <img src="images/survey.webp" alt="Gráfico de barras com a utilidade média de cada funcionalidade, de 1 a 5; registar uma ocorrência com fotografias tem 4,7" loading="lazy" width="1200" height="484">
+            <figcaption>O que os colegas da IQA mais valorizam (média, de 1 a 5)</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next steps -->
+    <section id="next" class="section section-alt">
+      <div class="container">
+        <p class="section-tag">Próximos passos</p>
+        <h2>Até à 2.ª entrega, em março</h2>
+        <ol class="timeline">
+          <li>
+            <span class="when">Dezembro</span>
+            <span class="what">Backend num servidor, sessões e login com a conta do AGIR</span>
+          </li>
+          <li>
+            <span class="when">Janeiro</span>
+            <span class="what">O ecrã Hoje e os processos com dados reais; executar um passo e criar um registo</span>
+          </li>
+          <li>
+            <span class="when">Fevereiro</span>
+            <span class="what">Trabalho sem rede e conflitos; a primeira tarefa completa de ponta a ponta</span>
+          </li>
+          <li>
+            <span class="when">Março</span>
+            <span class="what">Documentos, avisos de tarefas novas e um piloto com colegas da IQA</span>
+          </li>
+        </ol>
+
+        <div class="milestones">
+          <div><span>13/12/2026</span>1.ª entrega</div>
+          <div><span>28/03/2027</span>2.ª entrega</div>
+          <div><span>28/05/2027</span>Entrega final</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Links -->
+    <section class="section">
+      <div class="container links">
+        <div class="link-box">
+          <h3>Vídeo da 1.ª entrega</h3>
+          <p>Em breve.</p>
+        </div>
+        <div class="link-box">
+          <h3>Código</h3>
+          <p>Repositório privado no GitHub, com acesso do orientador.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Miguel Pereira Pinto Lopes · a22404033 · Licenciatura em Engenharia Informática, Universidade Lusófona</p>
+      <p>O AGIR é um produto da IQA. As imagens usam o ambiente de testes da IQA e dados fictícios.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
