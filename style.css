@@ -351,7 +351,7 @@ figcaption {
 
 .links {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
 
@@ -363,6 +363,7 @@ figcaption {
 
 .link-box h3 { font-size: 1.05rem; margin-bottom: 6px; }
 .link-box p { margin: 0; color: var(--muted); }
+.link-box a { color: var(--accent-dark); }
 
 /* Footer */
 
